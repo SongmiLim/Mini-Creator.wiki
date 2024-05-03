@@ -1,38 +1,40 @@
-Welcome to the Mini-Creator wiki!
+<br>
 
+# Welcome to the Mini-Creator wiki!
+<br>
+<br>
 
-Feature
-------------------------------------------------------------------------------
-[ UI 에디터 ]
+## 01. 소개
+Mini Creator는 C++, OpenGL 등을 이용하여 만든 "간단한 3D 엔진"입니다.<br> 
+3D 모델을 로드하고 렌더링하며, 카메라 조작 및 조명 설정 등 다양한 기능을 제공합니다.
+<br>
+<br>
+![스크린샷 2024-04-28 190217](https://github.com/SongmiLim/Mini-Creator/assets/99317323/22e4181b-47af-49e9-a548-bf8f92b2dadd)
+<br>
+<br>
+<br>
 
-animation 적용: 360도 회전하는 애니메이션 효과를 체크박스를 이용하여 자유롭게 선택할 수 있습니다.
+## 02. 기능
 
-gamma 값 변경: 사용자의 디스플레이 환경에 맞게 이미지의 밝기와 명암비를 조절할 수 있습니다.
+3D 모델 로드 및 렌더링: 사용자가 선택한 3D 모델을 로드하고 렌더링합니다.<br> 
 
-window color 변경: 원하는 배경색으로 변경하여 이용할 수 있습니다.
+Transform: 로드된 3D 모델의 위치와 크기를 조절할 수 있습니다.<br> 
 
-transform 조절: 로드된 3D 모델의 위치와 크기를 조절할 수 있습니다.
+Animation: 360도 회전하는 애니메이션을 적용하여 3D 모델을 모든 각도에서 확인할 수 있습니다.<br>
 
-camera 조작: camera의 position, fov, yaw, pitch를 조절할 수 있습니다.
+Camera 조작: 키보드 및 마우스를 사용하여 사용자는 camera의 position, fov, yaw, pitch를 조절할 수 있습니다.<br> 
 
-Light 설정: light의 position, ambient, diffuse, specular를 조절하여 장면의 조명을 변경할 수 있습니다.
-
-
-
-
-[ 키보드 이벤트 ]
-
-Camera 조작: 
-키보드의 'E', 'Q' 키를 이용하여 camera의 위치를 위, 아래로 이동할 수 있습니다.
-키보드의 'W', 'S' 키를 이용하여 camera의 위치를 앞, 뒤로 이동할 수 있습니다.
-키보드의 'A', 'D' 키를 이용하여 camera의 위치를 왼쪽, 오른쪽으로 이동할 수 있습니다.
-
-
-
-
-[ 마우스 이벤트 ]
-
-마우스 오른쪽 버튼을 이용하여 camera의 yaw, pitch를 조절할 수 있습니다.
-마우스 스크롤 버튼을 이용하여 zoom-in/out을 조절할 수 있습니다.
-
-
+Light 설정: 사용자는 light의 position, ambient, diffuse, specular를 조절하여 장면의 조명을 변경할 수 있습니다.
+<br>
+<br>
+![GIFMaker_me](https://github.com/SongmiLim/Mini-Creator/assets/99317323/b17fbe43-3add-4ac3-aa36-3de0a4839a55)
+<br>
+![GIFMaker_me (1)](https://github.com/SongmiLim/Mini-Creator/assets/99317323/f7257bf8-bacb-4d22-ac64-33168429f970)
+<br>
+<br>
+<br>
+더 자세한 내용은 
+[Feature](https://github.com/SongmiLim/Mini-Creator/wiki/Feature) 참고
+<br>
+<br>
+<br>
