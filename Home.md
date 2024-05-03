@@ -1,5 +1,3 @@
-<br>
-
 # Welcome to the Mini-Creator wiki!
 <br>
 <br>
