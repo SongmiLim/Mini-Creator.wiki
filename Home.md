@@ -1,4 +1,4 @@
-# Welcome to the Mini-Creator wiki!
+# <img src="https://cdn-icons-png.flaticon.com/128/2278/2278897.png" width="80" height="80"/>Welcome to the Mini-Creator wiki!
 <br>
 <br>
 
